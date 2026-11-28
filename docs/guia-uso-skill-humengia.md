@@ -97,6 +97,8 @@ Una respuesta breve pero comprobable: **norma aplicada y fuente**, **estado real
 
 ## 6. Actualizar la skill sin perder trazabilidad
 
+Para seguir el procedimiento completo en cada aplicación (Claude Desktop, Claude Code, ChatGPT Desktop, Codex, Cursor, Visual Studio, VS Code y Gemini CLI), consulta la [guía de actualización para personas](./actualizar-skill-humengia.md). Incluye cómo actualizar la copia fuente, verificar archivos, activar la versión nueva y documentar una prueba real.
+
 La fuente de verdad es el repositorio HUMENGIA y sus decisiones, no una copia olvidada en una carpeta de agente.
 
 1. Comprueba el nuevo commit de `main` y las PR/decisiones incorporadas.

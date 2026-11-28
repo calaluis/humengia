@@ -206,8 +206,11 @@ Para cada aplicación en la que una persona instale HUMENGIA:
 
 ## 10. Desinstalar, actualizar y limitaciones
 
+**Actualización paso a paso para cada agente:** [guía para actualizar HUMENGIA sin perder trazabilidad](./actualizar-skill-humengia.md). Distingue instalaciones de cuenta de las locales, registra versiones y comprueba que el agente cargó realmente la nueva skill.
+
+
 - **Skills locales:** elimina **solo** la carpeta `humengia-review` de la ubicación elegida, nunca las carpetas generales de configuración de otro agente. Para actualizar, revisa los cambios en el repo y vuelve a copiar el paquete; después verifica reconocimiento y comportamiento.
-- **Skills de cuenta:** utiliza la opción de desactivar/eliminar de la aplicación y vuelve a cargar la versión aprobada cuando corresponda. No se actualizan necesariamente con `git pull`.
+- **Skills de cuenta:** utiliza el mecanismo de edición o actualización que ofrezca tu producto, comprueba la versión instalada y su estado de aprobación. No elimines una habilidad compartida por defecto ni presupongas actualización mediante `git pull`.
 - **Conflictos:** dos skills del mismo nombre en carpetas distintas pueden tener precedencia definida por el agente. Verifica **qué versión se activó**.
 - **Seguridad:** no concedas permisos de acceso a secretos, producción o repositorios privados simplemente por instalar la skill. Mantén las políticas del proyecto y las autorizaciones humanas según DEC-002.
 - **Resultados y reglas:** según [DEC-002](../decisiones/DEC-002-delegacion-revision-humano-ia.md) la evidencia debe corresponder a la afirmación revisada; y según [DEC-004/UI-1](../decisiones/DEC-004-aceptacion-funcional-interfaz.md) una capacidad de usuario con interfaz no se considera terminada solo porque su backend o sus pruebas técnicas funcionen.
