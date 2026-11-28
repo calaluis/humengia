@@ -1,6 +1,6 @@
 # DEC-004 — Aceptación funcional desde la interfaz de usuario (UI-1)
 
-**Estado:** Propuesta para revisión humana; no adoptada ni validada empíricamente  
+**Estado:** Adoptada para experimentación controlada mediante PR #9 y resolución del mantenedor en Issue #8; no validada empíricamente  
 **Fecha:** 2026-11-07  
 **Ámbito:** Aplicaciones web, de escritorio y móviles con interacción usuaria  
 **Responsable de aceptación:** Mantenedor humano de HUMENGIA  
@@ -12,7 +12,7 @@ Un incremento puede tener servicios, controladores, persistencia, pruebas automa
 
 La observación de origen se comunica como aprendizaje generalizable; **no se publica ni se da por verificada en este repositorio evidencia de proyectos privados**.
 
-## 2. Regla propuesta
+## 2. Regla UI-1
 
 **UI-1 — Aceptación funcional desde la interfaz.** En aplicaciones destinadas a utilizarse mediante una interfaz de usuario —web, escritorio o móvil— una funcionalidad **no debe declararse terminada como capacidad operativa para el cliente** hasta que el usuario autorizado pueda ejecutar el flujo acordado de extremo a extremo a través de esa interfaz y comprobar su resultado.
 
@@ -60,13 +60,13 @@ La evidencia puede ser una prueba de aceptación, demostración, grabación o re
 
 ## 6. Relación con HUMENGIA
 
-Esta propuesta concreta el principio de **Propósito humano**, la **Ingeniería demostrable** y la distinción de R4 entre artefacto implementado, comportamiento técnico probado y capacidad efectiva de uso. No reemplaza las decisiones existentes ni modifica los niveles N1–N3.
+Esta regla concreta el principio de **Propósito humano**, la **Ingeniería demostrable** y la distinción de R4 entre artefacto implementado, comportamiento técnico probado y capacidad efectiva de uso. No reemplaza las decisiones existentes ni modifica los niveles N1–N3.
 
 ## 7. Estado de decisión
 
-La regla UI-1 queda propuesta en [Issue #8](https://github.com/calaluis/humengia/issues/8) para revisión humana.
+**Decisión del mantenedor (2026-11-07):** UI-1 fue aprobada e incorporada a `main` por la [PR #9](https://github.com/calaluis/humengia/pull/9), fusionada el 2026-11-07 a las 20:29 UTC (merge commit `73221fe885772b8cc488aff7da2c10d96f7a7890`). La resolución explícita quedó registrada en el [comentario de cierre de Issue #8](https://github.com/calaluis/humengia/issues/8#issuecomment-6712647457); la issue se cerró como completada.
 
-**La creación o eventual fusión de esta DEC no demuestra por sí misma beneficios empíricos.** Si se aprueba, la regla quedará adoptada para experimentación controlada y deberá contrastarse con resultados de uso, efectos no deseados y sobrecarga. No autoriza cambios en otros proyectos ni declara aprobaciones de clientes inexistentes.
+**Alcance de la aceptación:** regla **adoptada para experimentación controlada**, no validada empíricamente. La integración documental no demuestra beneficios generales de calidad, eficiencia u oportunidad. Su utilidad deberá contrastarse con casos reales, efectos no deseados y sobrecarga. La regla no autoriza cambios en otros proyectos ni atribuye aprobaciones de clientes inexistentes.
 
 ## 8. Fundamentación normativa (referencias, no declaración de conformidad)
 
@@ -86,6 +86,6 @@ UI-1 es una **regla propia de HUMENGIA** consistente con modelos y prácticas de
 - **Pruebas funcionales:** verificar operaciones y resultados acordados. En sistemas con interfaz usuaria, al menos la aceptación de la capacidad operativa requiere observar el flujo pertinente desde esa interfaz.
 - **Pruebas no funcionales:** seleccionar según riesgo las que correspondan a interacción, rendimiento, seguridad, fiabilidad, accesibilidad y otras características relevantes; una UI navegable no garantiza estas cualidades.
 - **Pruebas técnicas y aceptación de usuario:** son complementarias. Pueden realizarse en distintos niveles y con distintas técnicas; el criterio UI-1 no impone una herramienta, un número universal de pruebas ni un proceso de certificación.
-- **Limitación:** la propuesta se apoya en descripciones y conceptos publicados por ISO, sin afirmar evaluación de conformidad, certificación ni reproducción del contenido íntegro de las normas.
+- **Limitación:** esta fundamentación se apoya en descripciones y conceptos publicados por ISO, sin afirmar evaluación de conformidad, certificación ni reproducción del contenido íntegro de las normas.
 
-**Trazabilidad:** esta fundamentación amplía la justificación de [Issue #8](https://github.com/calaluis/humengia/issues/8), sin alterar el estado **propuesto** de UI-1 ni los derechos de aprobación del mantenedor humano.
+**Trazabilidad:** esta fundamentación amplía la justificación de [Issue #8](https://github.com/calaluis/humengia/issues/8) y conserva la decisión del mantenedor enlazada en §7; no equivale a certificación, conformidad o validación empírica.
