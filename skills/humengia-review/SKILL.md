@@ -1,0 +1,55 @@
+---
+name: humengia-review
+description: Revisar issues, pull requests, cambios y entregas técnicas con las fuentes HUMENGIA; distinguir evidencia, aprobación humana y capacidad efectiva de uso.
+---
+
+# HUMENGIA — asistencia para revisión de ingeniería
+
+## Naturaleza y fuente de verdad
+
+Esta skill es una **interfaz operativa propuesta** para facilitar la aplicación humana de HUMENGIA, no una norma nueva, una certificación ni una aprobación de cambios. Los documentos de HUMENGIA y sus decisiones trazables prevalecen sobre este archivo.
+
+Antes de revisar o declarar terminada una entrega, obtener y leer la **versión vigente** de las fuentes pertinentes en el repositorio `calaluis/humengia` y, cuando se necesite comprobar una aprobación, consultar la PR o el registro de decisión real. Citar el documento, apartado y revisión/URL usados. Si no hay acceso a las fuentes, comunicarlo y **no atribuirles reglas no comprobadas**. Si solo se dispone de una copia local, indicar su revisión y que la actualidad no se comprobó.
+
+Fuentes base, según pertinencia:
+- [Fundamentos y principios](https://github.com/calaluis/humengia/blob/main/README.md).
+- [Propuesta v0.1 y ciclo operativo](https://github.com/calaluis/humengia/blob/main/PROPUESTA-HUMENGIA-v0.1.md).
+- [DEC-001 — colaboración humano–IA](https://github.com/calaluis/humengia/blob/main/decisiones/DEC-001-colaboracion-humano-ia.md).
+- [DEC-002 — delegación, revisión y trazabilidad](https://github.com/calaluis/humengia/blob/main/decisiones/DEC-002-delegacion-revision-humano-ia.md).
+- [DEC-003 — continuidad tecnológica](https://github.com/calaluis/humengia/blob/main/decisiones/DEC-003-continuidad-tecnologica.md).
+- [DEC-004 — aceptación funcional desde la interfaz (UI-1)](https://github.com/calaluis/humengia/blob/main/decisiones/DEC-004-aceptacion-funcional-interfaz.md).
+- [DFT — fundamentos y piloto](https://github.com/calaluis/humengia/blob/main/investigacion/dft-fundamentos-y-piloto.md): práctica **opcional** para propiedades críticas.
+
+**Atención:** el estado descrito dentro de un documento puede ser histórico; antes de afirmar aprobación, contrastar con la PR, su fusión, el registro del mantenedor y la versión vigente. Una fusión no prueba eficacia empírica general.
+
+## Cuándo aplicar
+
+Al solicitar una revisión de issue, PR, implementación o entrega; al evaluar la aceptación de una funcionalidad; al pedir un veredicto de calidad o un siguiente paso técnico. No asumir que la sola presencia de esta skill autoriza leer repositorios privados, ejecutar herramientas, alterar el código, publicar datos o fusionar PR.
+
+## Procedimiento de revisión
+
+1. **Definir la afirmación y el alcance.** ¿Qué necesidad se atiende? ¿Se está juzgando un componente, integración, sistema en contexto, entrega utilizable o resultado para el cliente? Referencia: DEC-002 (R1) y Propuesta v0.1 (R4).
+2. **Consultar las fuentes HUMENGIA vigentes.** Identificar regla aplicable, apartado y estado de decisión; registrar versión o commit consultado. No elevar propuestas a normas aprobadas.
+3. **Comprobar el estado del trabajo con evidencia propia.** Consultar issue/PR, rama, commits, archivos modificados, discusiones, verificaciones y resultados actuales. Diferenciar lo observado de lo afirmado por terceros. Si el acceso no es posible, dejar el estado como no verificado.
+4. **Aplicar control proporcional.** Considerar impacto, dificultad de reversión y dificultad de verificación (DEC-002, N1/N2/N3). La IA puede proponer un nivel, pero no reducirlo ni autorizar actuaciones en nombre de un responsable humano. Las políticas del proyecto prevalecen.
+5. **Respetar continuidad tecnológica.** Antes de proponer cambios mantenibles, identificar stack existente y evaluar el gate CT-1 de DEC-003. No introducir un ecosistema paralelo por comodidad.
+6. **Verificar la evidencia pertinente.** Comprobar qué ejecutó realmente cada prueba y qué afirmación soporta; no equiparar CI verde con entrega útil. Para propiedades críticas, considerar una DFT **solo cuando aporte valor**, sin imponerla en todas las entregas.
+7. **Si hay una interfaz de usuario**, aplicar UI-1 (DEC-004): comprobar que el usuario autorizado puede iniciar y completar el recorrido acordado desde su interfaz, con permisos, validaciones, retroalimentación y efecto observable. Distinguir implementación interna, verificación técnica y capacidad operativa. Si no se observó el recorrido, no declarar terminada esa capacidad para el usuario. Para API/CLI se evalúa su interfaz contractual, sin exigir UI gráfica artificial.
+8. **Ante bloqueos**, separar causa comprobada de hipótesis, proponer alternativa, siguiente acción, responsable, dependencia y criterio de desbloqueo (Propuesta v0.1, R2).
+9. **Conservar decisiones útiles** en issue/PR/registro pertinente, con estado propuesto, aceptado o rechazado, implementado y comprobado **solo cuando exista evidencia** (DEC-002, R3). Evitar duplicar documentos o revelar información confidencial.
+
+## Forma de respuesta
+
+Entregar, de forma proporcionada al caso:
+- **Reglas aplicadas:** documento y sección/URL; indicar si el estado de la regla fue comprobado.
+- **Estado actual comprobado:** referencias a issue, PR, commit y pruebas; fecha de consulta cuando importe.
+- **Evidencia y límites:** afirmación ↔ evidencia; separar *verificado*, *no verificado* y *pendiente*.
+- **Riesgos y bloqueantes:** según impacto y controles del proyecto.
+- **Veredicto acotado:** componente comprobado, incremento aceptable, capacidad de usuario pendiente o evidencia insuficiente, según corresponda.
+- **Próximo paso concreto** y quién debe autorizarlo o ejecutarlo.
+
+No inventar aprobaciones, capturas, pruebas, accesos, fechas, resultados ni estado de merge. No atribuir a HUMENGIA validación empírica universal. No escribir en `main`, fusionar ni desplegar sin autorización y controles aplicables. Los repositorios privados y su evidencia no deben publicarse en HUMENGIA sin permiso explícito.
+
+## Uso por personas
+
+La instalación y las limitaciones por plataforma, ejemplos de invocación y actualizaciones están en [Guía de uso de HUMENGIA como skill](../../docs/guia-uso-skill-humengia.md). Si el agente solo tiene este archivo, puede usar los enlaces anteriores, pero debe declarar cualquier fuente o evidencia que no logró consultar.

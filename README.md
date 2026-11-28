@@ -54,6 +54,10 @@ Investigaremos enfoques existentes, formularemos hipótesis, realizaremos experi
 
 La metodología debe estar al servicio de la ingeniería, y la ingeniería al servicio de las personas.
 
+## Guía práctica para utilizar HUMENGIA con agentes de IA
+
+La propuesta de [skill de revisión HUMENGIA](./skills/humengia-review/SKILL.md) puede ayudar a aplicar las decisiones del marco al revisar issues, PR y entregas técnicas. Consulta la [guía para personas](./docs/guia-uso-skill-humengia.md) para instalarla en agentes compatibles, invocarla, mantenerla actualizada y conocer sus límites. La skill no sustituye las fuentes originales ni la revisión y autorización humana.
+
 ## Estado del proyecto
 
 **Versión conceptual: 0.1 — Fundamentos iniciales en discusión.**
