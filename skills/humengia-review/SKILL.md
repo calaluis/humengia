@@ -22,6 +22,17 @@ Fuentes base, según pertinencia:
 
 **Atención:** el estado descrito dentro de un documento puede ser histórico; antes de afirmar aprobación, contrastar con la PR, su fusión, el registro del mantenedor y la versión vigente. Una fusión no prueba eficacia empírica general.
 
+### Puerta de verificación de aprobación (antes de emitir el veredicto normativo)
+
+Si una conclusión depende de que una regla esté aprobada, **no basta leer la cabecera del documento ni el estado abierto/cerrado de una issue**:
+
+1. Consultar el documento y su revisión en la rama vigente; identificar la decisión aplicable.
+2. Consultar el estado real de su PR (fusionada o no; fecha y merge commit) **y**, si existe, el comentario o resolución explícita del mantenedor en la issue asociada.
+3. Ante discrepancias entre una cabecera histórica y la aprobación trazable, exponer ambas con enlaces y diferenciar **aprobada para experimentación** de **validada empíricamente**. No etiquetar como «sin confirmar» una decisión cuando se dispone de evidencia suficiente de aprobación.
+4. Si no se puede acceder a la PR o la resolución necesaria, indicar **aprobación no verificada**, sin inventarla. No reemplazar fuentes actuales por suposiciones de memoria.
+
+**Caso de control conocido (UI-1):** la [PR #9 de HUMENGIA](https://github.com/calaluis/humengia/pull/9) fue fusionada el 2026-11-07 (merge `73221fe`) y el [mantenedor la declaró aprobada en Issue #8](https://github.com/calaluis/humengia/issues/8#issuecomment-6712647457). UI-1 está **adoptada para experimentación controlada**, **no** empíricamente validada. Esta referencia es un ejemplo verificable, no una lista estática exhaustiva: consultar el estado vigente antes de citarlo.
+
 ## Cuándo aplicar
 
 Al solicitar una revisión de issue, PR, implementación o entrega; al evaluar la aceptación de una funcionalidad; al pedir un veredicto de calidad o un siguiente paso técnico. No asumir que la sola presencia de esta skill autoriza leer repositorios privados, ejecutar herramientas, alterar el código, publicar datos o fusionar PR.
