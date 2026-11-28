@@ -56,7 +56,7 @@ La metodología debe estar al servicio de la ingeniería, y la ingeniería al se
 
 ## Guía práctica para utilizar HUMENGIA con agentes de IA
 
-La propuesta de [skill de revisión HUMENGIA](./skills/humengia-review/SKILL.md) puede ayudar a aplicar las decisiones del marco al revisar issues, PR y entregas técnicas. Consulta la [guía para personas](./docs/guia-uso-skill-humengia.md) para instalarla en agentes compatibles, invocarla, mantenerla actualizada y conocer sus límites. La skill no sustituye las fuentes originales ni la revisión y autorización humana.
+La propuesta de [skill de revisión HUMENGIA](./skills/humengia-review/SKILL.md) puede ayudar a aplicar las decisiones del marco al revisar issues, PR y entregas técnicas. Consulta la [guía para personas](./docs/guia-uso-skill-humengia.md) para instalarla en agentes compatibles, invocarla y conocer sus límites. Si HUMENGIA cambia, sigue la [guía de actualización por agente](./docs/actualizar-skill-humengia.md) antes de reemplazar una skill instalada. La skill no sustituye las fuentes originales ni la revisión y autorización humana.
 
 ## Estado del proyecto
 
