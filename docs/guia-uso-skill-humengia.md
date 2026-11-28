@@ -25,6 +25,8 @@ La skill es un punto de entrada, **no una copia normativa autosuficiente**. Ante
 
 Los encabezados históricos pueden decir «propuesta» incluso después de una PR fusionada: **consultar el historial real de aprobación** y no inferir validación empírica. Referencias de decisiones: [PR #6 (R1–R4)](https://github.com/calaluis/humengia/pull/6), [PR #7 (CT-1)](https://github.com/calaluis/humengia/pull/7), [PR #9 (UI-1)](https://github.com/calaluis/humengia/pull/9), [Issue #10 y decisión DFT](https://github.com/calaluis/humengia/issues/10) y [PR #11](https://github.com/calaluis/humengia/pull/11).
 
+**Instalación en aplicaciones de escritorio (paso a paso):** [abrir la guía específica para ChatGPT Desktop, Claude Desktop, Claude Code Desktop, Codex Desktop, Cursor, Visual Studio, VS Code y Gemini CLI](./instalacion-skills-escritorio.md). Incluye rutas para Windows, instrucciones de interfaz, limitaciones de cuenta y verificación posterior. **Usa esa guía para las aplicaciones de escritorio**; los comandos breves de esta sección son solo una alternativa para agentes locales.
+
 ## 3. Instalación para Claude Code y Codex
 
 Los siguientes ejemplos están escritos para **PowerShell en Windows** y suponen que Git, Claude Code o Codex ya están instalados y configurados. Se pueden adaptar a otras plataformas. Comprueba las rutas y convenciones con la documentación actual de [Claude Code Skills](https://code.claude.com/docs/en/skills) y [Codex Skills](https://developers.openai.com/codex/skills).
