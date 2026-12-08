@@ -49,6 +49,16 @@ Al solicitar una revisión de issue, PR, implementación o entrega; al evaluar l
 8. **Ante bloqueos**, separar causa comprobada de hipótesis, proponer alternativa, siguiente acción, responsable, dependencia y criterio de desbloqueo (Propuesta v0.1, R2).
 9. **Conservar decisiones útiles** en issue/PR/registro pertinente, con estado propuesto, aceptado o rechazado, implementado y comprobado **solo cuando exista evidencia** (DEC-002, R3). Evitar duplicar documentos o revelar información confidencial.
 
+## Eficiencia de revisión: reutilizar antes de repetir (ensayo controlado)
+
+Esta pauta **operativiza**, sin crear una norma nueva, [DEC-002](../../decisiones/DEC-002-delegacion-revision-humano-ia.md) §§2, 5–6 y 8 (R1, R3, reutilización de contexto y costo del mecanismo) y la [Propuesta v0.1](../../PROPUESTA-HUMENGIA-v0.1.md) §7 (eficiencia, retrabajo y sobrecarga).
+
+1. **Partir de lo ya verificable.** Identificar la afirmación revisada, la PR/issue y su HEAD, las decisiones vigentes y las pruebas, trazas o revisiones ya enlazadas. Reutilizar el contexto pertinente de la sesión y consultar fragmentos concretos; ampliar la lectura ante contradicciones, cambios de estado o riesgos. **La evidencia histórica no confirma por sí sola el HEAD actual:** comprobar su versión, condiciones, alcance y vigencia.
+2. **Detectar la brecha real.** Relacionar cada criterio de aceptación y riesgo significativo con su evidencia existente. Distinguir lo cubierto, lo pendiente y lo invalidado por cambios posteriores. No reiterar pruebas solo por costumbre ni convertir una prueba parcial en una aceptación global.
+3. **Justificar cada comprobación adicional.** Antes de pedir otra prueba, revisor, documento o ciclo, explicitar únicamente cuando sea pertinente: **qué afirmación o riesgo falta cubrir, por qué no basta la evidencia disponible y cuál es el control suficiente de menor costo compatible con el riesgo**. Si no existe una brecha material, no solicitar trabajo adicional. Reutilizar resultados válidos, no duplicar registros.
+4. **Detener la revisión en su alcance.** Cuando la evidencia suficiente y los controles exigibles estén comprobados, emitir un veredicto acotado y terminar; registrar asuntos no bloqueantes en el issue/PR existente sin crear ciclos artificiales. Si falta evidencia esencial, señalar el bloqueo y la acción mínima necesaria. No saltarse pruebas de seguridad, controles N2/N3, autorización humana, validación física o requisitos del proyecto para ahorrar tiempo.
+5. **No afirmar ahorro sin medición.** Solo en pilotos que el responsable decida medir, observar tiempo humano total (incluidas correcciones), retrabajo, costo de herramientas cuando exista dato, controles nuevos/reutilizados y defectos relevantes. Registrar junto a la evidencia ya existente; separar mediciones de estimaciones y no extrapolar un caso aislado.
+
 ## Forma de respuesta
 
 Entregar, de forma proporcionada al caso:
